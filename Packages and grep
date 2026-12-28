@@ -1,0 +1,32 @@
+Linux Lab: [Packages and grep]
+Date: 12/28/27
+1. Objective
+Today I am practicing creating chain commands using “grep”. I have been exploring packages using apt-cache (Advanced Package Tool) and learning how to search, display, update, remove and check dependencies for packages.  
+2. Key Concepts
+Command	Purpose
+apt search	Search packages
+apt show	Display package information
+apt list	List packages
+apt update	Refresh package indexes
+apt upgrade	Upgrade installed packages
+apt install	Install packages
+apt remove	Remove packages
+apt-cache depends	Inspect dependencies
+apt-cache policy	Inspect package versions and sources
+
+		
+		
+3. Hands-on Practice
+Task: Search for packages, display data on packages, identify dependencies, find package policy. 
+Commands executed:
+apt-cache search python
+apt-cache search python | grep library
+apt-cache show python3
+apt-cache depends python3
+apt-cahe policy python3
+4. Result: What happened? Did the command work as expected?
+I was able to see all of the packages available in apt-cache. I was able to execute each command without any issue. 
+		
+5. Takeaways:
+I don’t know what any of it means yet but I am confident in my ability to locate a package and get information about it. Using “|” I was able to create my first command with multiple instructions. For example “apt-cache search python | grep -I library” tells the terminal to first search for the python package, then search for all lines containing the word library. I can tell grep is a powerful search function, so I will be spending more time focusing on it.
+
